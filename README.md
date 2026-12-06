@@ -1,4 +1,4 @@
-# Hi, I'm Varun Kumar 👋
+# Hi, I'm Varun Kumar 
 
 ### Aspiring RTL Design Engineer | ECE Undergraduate
 
@@ -7,14 +7,14 @@ I'm currently strengthening my skills in Verilog HDL, digital circuit design and
 
 ---
 
-### 💻 Technical Skills
+###  Technical Skills
 
 - **HDL:** Verilog
 - **Digital Design:** Combinational and Sequential Circuits
 - **Simulation Tools:** QuestaSim, AMD Vivado
 - **Areas of Interest:** RTL Design, FPGA Design, Digital IC Design
 
-### 📚 Currently Learning
+###  Currently Learning
 
 - Verilog HDL and RTL Coding
 - Testbench Development
@@ -22,12 +22,12 @@ I'm currently strengthening my skills in Verilog HDL, digital circuit design and
 - Digital Design and Verification
 - FPGA Implementation
 
-### 🎯 Career Interests
+###  Career Interests
 
 RTL Design Engineer | VLSI Design Engineer | FPGA Engineer
 
-### 🤝 Connect With Me
+###  Connect With Me
 - **GitHub:** [sirikondavarun](https://github.com/sirikondavarun)
 - **LinkedIn:** https://linkedin.com/in/varunsirikonda
   
-⭐ *Learning, building and growing in the world of VLSI and Semiconductor Design.*
+ *Learning, building and growing in the world of VLSI and Semiconductor Design.*
