@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Varun Kumar 👋
 
-<!--
-**sirikondavarun/sirikondavarun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring RTL Design Engineer | ECE Undergraduate
 
-Here are some ideas to get you started:
+I'm an Electronics and Communication Engineering student passionate about VLSI Design, RTL Design, Digital Electronics and FPGA Development.
+I'm currently strengthening my skills in Verilog HDL, digital circuit design and functional simulation through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Technical Skills
+
+- **HDL:** Verilog
+- **Digital Design:** Combinational and Sequential Circuits
+- **Simulation Tools:** QuestaSim, AMD Vivado
+- **Areas of Interest:** RTL Design, FPGA Design, Digital IC Design
+
+### 📚 Currently Learning
+
+- Verilog HDL and RTL Coding
+- Testbench Development
+- Finite State Machines (FSM)
+- Digital Design and Verification
+- FPGA Implementation
+
+### 🎯 Career Interests
+
+RTL Design Engineer | VLSI Design Engineer | FPGA Engineer
+
+### 🤝 Connect With Me
+- **GitHub:** [sirikondavarun](https://github.com/sirikondavarun)
+- **LinkedIn:** https://linkedin.com/in/varunsirikonda
+  
+⭐ *Learning, building and growing in the world of VLSI and Semiconductor Design.*
